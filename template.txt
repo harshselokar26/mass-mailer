@@ -1,0 +1,28 @@
+Subject: Application for Backend / GenAI Engineering Opportunities
+
+Hi {first_name},
+
+I'm Harsh Selokar, a Backend & GenAI Engineer based in Mumbai, currently working as an AI & Software Intern at Informatrix IT Solutions, where I build FastAPI services integrating the Claude API, RAG pipelines, and OAuth-based multi-platform integrations on AWS.
+
+I'm reaching out because I'm interested in exploring Backend, GenAI, and Software Engineering opportunities at {company}. A few things from my background that might be relevant:
+
+- Built and shipped a social media automation platform using FastAPI, PostgreSQL, Docker, and AWS, integrating LLM-based content generation with structured validation and fallback handling.
+- Built RAG pipelines using LangChain and Pinecone, including a multi-agent content pipeline with automated validation and revision loops.
+- Implemented OAuth 2.0 and webhook-based integrations across five external platforms with retry logic and audit logging.
+- Built and deployed FastAPI services for hospital search, appointment booking, and bed availability using AWS EC2, PostgreSQL, and Docker.
+- Solved 200+ DSA problems across LeetCode and CodeChef; B.Tech in Computer Science with a CGPA of 7.72.
+
+I'd love to be considered for any relevant Backend Engineer, GenAI Engineer, or Software Engineer opportunities at {company}. I've attached my resume for reference.
+
+I'd be happy to share more details or connect for a quick conversation if there is a suitable opportunity.
+
+Thank you for your time and consideration.
+
+Best regards,
+Harsh Selokar
+Mumbai, India
++91 97661 98426
+harshselokar07@gmail.com
+
+LinkedIn: https://www.linkedin.com/in/harsh-selokar-1412b725b/
+GitHub: https://github.com/harshselokar26
